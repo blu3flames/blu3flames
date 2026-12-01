@@ -12,7 +12,7 @@ $\color{#427791}{\text{⠀ ⠀ ⠀☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀�
 
 <p align="left"
 
-$\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀ ⠀ dbls ⠀ ⠀ iwec ⠀ ⠀.}}$
+$\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀ ⠀ dbls ⠀ ⠀ dni ⠀ ⠀.}}$
 
 <p align="left"
  
