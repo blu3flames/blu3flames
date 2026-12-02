@@ -16,5 +16,5 @@ $\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀
 
 <p align="left"
  
-$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀ ⠀. ⠀ profic⠀ ⠀ dark⠀ ⠀ dni⠀ ⠀ ⠀}}$
+$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀ ⠀. ⠀ pro/dark⠀  ⠀ dni⠀ ⠀ ⠀}}$
 
