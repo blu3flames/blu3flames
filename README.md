@@ -12,9 +12,9 @@ $\color{#427791}{\text{⠀ ⠀ ⠀☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀�
 
 <p align="left"
 
-$\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀ ⠀ dbls ⠀ ⠀ dni ⠀ ⠀.}}$
+$\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀ ⠀ dbls ⠀ dni ⠀ ⠀.}}$
 
 <p align="left"
  
-$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀ ⠀. ⠀ pro/dark⠀  ⠀ dni⠀ ⠀ ⠀}}$
+$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀ ⠀. ⠀ pro/dark⠀⠀ dni⠀ ⠀ ⠀}}$
 
