@@ -1,10 +1,10 @@
 <img src="https://64.media.tumblr.com/6526e186697e8ef4373deb8f22a9ccaa/2212c667b4edcf08-cb/s1280x1920/2058d086fef56c0294dacb1451235d74ab508889.pnj" alt="Description" width="300">
 
-$\color{#427791}{\text{☆  ⠀ ⠀ ┈ ⠀ ⠀ ⠀ dabi⠀ ⠀ or⠀ ⠀rotz ⠀ ⠀ ⠀ ! ⠀⠀ ⠀spam⠀ ⠀acc ⠀ ⠀.}}$
+$\color{#427791}{\text{ ⠀ ⠀☆  ⠀ ⠀ ┈ ⠀ ⠀ ⠀ dabi⠀ ⠀ or⠀ ⠀rotz ⠀ ⠀ ⠀ ! ⠀⠀ ⠀spam⠀ ⠀acc ⠀ ⠀.}}$
  
 
 
-$\color{#427791}{\text{☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀⠀ ⠀ he⠀ ⠀  hx ⠀ ⠀ ⠀hxmn }}$
+$\color{#427791}{\text{ ⠀ ⠀☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀⠀ ⠀ he⠀ ⠀  hx ⠀ ⠀ ⠀hxmn }}$
 
 <p align="left"
 
@@ -12,9 +12,9 @@ $\color{#427791}{\text{☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀⠀ ⠀ he⠀
 
 <p align="left"
 
-$\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀ ⠀ dbls  ⠀ ⠀⠀ dni ⠀ ⠀.}}$
+$\color{#427791}{\text{ ⠀ ⠀☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀ ⠀ dbls  ⠀ ⠀⠀ dni ⠀ ⠀.}}$
 
 <p align="left"
  
-$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀. ⠀ pro ⠀⠀/  ⠀dark ⠀⠀⠀dni⠀ ⠀ ⠀}}$
+$\color{#427791}{\text{ ⠀ ⠀☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀. ⠀ pro ⠀⠀/  ⠀dark ⠀⠀⠀dni⠀ ⠀ ⠀}}$
 
