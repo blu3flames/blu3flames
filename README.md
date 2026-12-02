@@ -4,7 +4,7 @@ $\color{#427791}{\text{☆  ⠀ ⠀ ┈ ⠀ ⠀ ⠀ dabi⠀ ⠀ or⠀ ⠀rotz �
  
 
 
-$\color{#427791}{\text{⠀ ⠀ ⠀☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀⠀ ⠀ he⠀ ⠀  hx ⠀ ⠀ ⠀hxmn }}$
+$\color{#427791}{\text{☆⠀ ⠀17⠀ ⠀ ⠀ yrs ⠀ ⠀ ⠀. ⠀⠀ ⠀ he⠀ ⠀  hx ⠀ ⠀ ⠀hxmn }}$
 
 <p align="left"
 
@@ -16,5 +16,5 @@ $\color{#427791}{\text{☆ ┈ ⠀  dabi⠀ ⠀ fictionkin ⠀ ⠀ ⠀ ! ⠀ ⠀
 
 <p align="left"
  
-$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀. ⠀ pro ⠀ ⠀/ ⠀ ⠀dark ⠀ ⠀⠀dni⠀ ⠀ ⠀}}$
+$\color{#427791}{\text{☆ hotwings⠀ ⠀ shigadabi⠀ ⠀ int ⠀. ⠀ pro ⠀⠀/  ⠀dark ⠀⠀⠀dni⠀ ⠀ ⠀}}$
 
