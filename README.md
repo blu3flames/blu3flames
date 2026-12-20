@@ -1,4 +1,4 @@
-<img src="https://64.media.tumblr.com/6526e186697e8ef4373deb8f22a9ccaa/2212c667b4edcf08-cb/s1280x1920/2058d086fef56c0294dacb1451235d74ab508889.pnj" alt="Description" width="300">
+<img src="https://64.media.tumblr.com/edd04a5b045ddb3a92d744617195ac01/104311a80f23296d-1b/s640x960/93e3e0207de456c7a3c4cf7df490714ef8de1749.webp" alt="Description" width="300">
 
 $\color{#427791}{\text{☆  ⠀ ⠀ ┈ ⠀ ⠀ ⠀ dabi⠀ ⠀ or⠀ ⠀rotz ⠀ ⠀ ⠀ ! ⠀⠀ ⠀spam⠀ ⠀acc ⠀ ⠀.}}$
  
